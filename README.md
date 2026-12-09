@@ -1,2 +1,3 @@
-# voiceoftn08-oss
-Official website, privacy policy and safety standards for Vybesai.
+# Vybesai website
+
+Draft for review before publication. Confirm operator, monitored support email, safety officer, actual data collection, retention, deletion workflow and safety reporting/moderation implementation. Verify policies against the app and Play Console declarations. Upload site files at repository root.
